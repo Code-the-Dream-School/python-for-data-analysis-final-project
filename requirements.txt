@@ -1,0 +1,6 @@
+# Final project dashboard dependencies.
+# Streamlit Community Cloud installs from this file when you deploy in Week 11.
+
+streamlit
+pandas
+plotly

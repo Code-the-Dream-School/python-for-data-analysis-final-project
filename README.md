@@ -39,5 +39,6 @@ streamlit run streamlit_app.py
 | `proposal.md` | Week 5 | Your project proposal (dataset, question, feasibility, expected insights) |
 | `summary.md` | Week 10 | Your write-up of findings (question, data, findings, limitations) |
 | `data/cleaned_data.csv` | Week 10 | The cleaned dataset your dashboard reads |
+| `data.py` | Week 11 | Functions that load and filter the data for the dashboard |
 | `streamlit_app.py` | Week 11 | The dashboard |
 | `service_urls.txt` | Week 11 | Your deployed app URL |
